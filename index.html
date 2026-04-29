@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuentro Juvenil de Teatro</title>
+    <meta name="description"
+        content="Página oficial del Encuentro Juvenil de Teatro. Conoce nuestra historia, información, y participa en nuestro próximo evento.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#encuentros">Encuentros Anteriores</a></li>
+                <li><a href="#informacion">Información</a></li>
+                <li><a href="#programacion">Programación</a></li>
+                <li><a href="#importante">Importante <span class="badge-pulse">¡LEER!</span></a></li>
+                <li><a href="#participar" class="btn-primary-small">Participar</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="close-menu"><i class="ph ph-x"></i></div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#encuentros">Encuentros Anteriores</a></li>
+            <li><a href="#informacion">Información</a></li>
+            <li><a href="#programacion">Programación</a></li>
+            <li><a href="#importante">Importante <span class="badge-pulse">¡LEER!</span></a></li>
+            <li><a href="#participar">Participar</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </div>
+
+    <main id="view-home" class="view-section active">
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg" style="background-image: url('assets/images/hero.png');"></div>
+        <div class="hero-content">
+            <img src="assets/images/logo.png" alt="Encuentro Juvenil de Teatro" class="hero-logo-img">
+            <h1 style="display: none;">Encuentro Juvenil de Teatro</h1>
+            <p class="hero-subtitle">Donde el arte y la juventud se encuentran en un solo escenario.</p>
+            <div class="hero-buttons">
+                <a href="#importante" class="btn-secondary">Leer Información Importante <i class="ph ph-info"></i></a>
+                <a href="#participar" class="btn-primary">Inscribe a tu grupo <i class="ph ph-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Descubre más</span>
+            <i class="ph ph-caret-down"></i>
+        </div>
+    </section>
+
+    <!-- Encuentros Anteriores -->
+    <section id="encuentros" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Encuentros <span class="highlight">Anteriores</span></h2>
+                <p>Revive la magia de las ediciones pasadas. Cada año, cientos de jóvenes transforman el escenario con
+                    sus ideas e interpretaciones.</p>
+            </div>
+
+            <div class="gallery-scroll">
+                <a href="#view-edicion2023" class="gallery-item">
+                    <img src="assets/images/gallery1.png" alt="Encuentro Juvenil de Teatro 2023">
+                    <div class="gallery-overlay">
+                        <h3>Encuentro Juvenil de Teatro 2023</h3>
+                        <p>Una noche llena de emociones, donde grupos de todo el país mostraron obras originales
+                            abordando temáticas actuales.</p>
+                    </div>
+                </a>
+                <a href="#view-edicion2024" class="gallery-item">
+                    <img src="assets/images/gallery2.png" alt="Encuentro Juvenil de Teatro 2024">
+                    <div class="gallery-overlay">
+                        <h3>Encuentro Juvenil de Teatro 2024</h3>
+                        <p>Una edición marcada por la innovación escénica y obras que cautivaron a todo el público
+                            presente.</p>
+                    </div>
+                </a>
+                <a href="#view-edicion2025" class="gallery-item">
+                    <img src="assets/images/gallery1.png" alt="Encuentro Juvenil de Teatro 2025">
+                    <div class="gallery-overlay">
+                        <h3>Encuentro Juvenil de Teatro 2025</h3>
+                        <p>Nuevos talentos brillaron en el escenario, consolidando el encuentro como referente cultural
+                            juvenil.</p>
+                    </div>
+                </a>
+                <a href="#view-edicion2026" class="gallery-item">
+                    <img src="assets/images/gallery2.png" alt="Encuentro Juvenil de Teatro 2026">
+                    <div class="gallery-overlay">
+                        <h3>Encuentro Juvenil de Teatro 2026</h3>
+                        <p>La edición que rompió récords de participación y asistencia, uniendo a la comunidad con el
+                            arte.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información -->
+    <section id="informacion" class="section bg-darker">
+        <div class="container">
+            <div class="info-layout">
+                <div class="info-text">
+                    <h2>¿Por qué el <span class="highlight">Teatro</span>?</h2>
+                    <p>La cultura es el pilar fundamental para el desarrollo de la sociedad. Hoy en día, los jóvenes
+                        enfrentan múltiples problemáticas sociales, de identidad y expresión. El teatro ofrece un
+                        espacio seguro, libre y creativo donde pueden alzar su voz.</p>
+                    <p>En el <strong>Encuentro Juvenil de Teatro</strong>, buscamos fomentar la empatía, el trabajo en
+                        equipo y la reflexión crítica sobre nuestra realidad, utilizando el arte como herramienta de
+                        transformación.</p>
+                    <ul class="info-list">
+                        <li><i class="ph ph-check-circle"></i> Fomenta la creatividad</li>
+                        <li><i class="ph ph-check-circle"></i> Genera impacto social</li>
+                        <li><i class="ph ph-check-circle"></i> Crea lazos comunitarios</li>
+                    </ul>
+                    <a href="#view-cultura" class="btn-primary mt-2">Continuar viendo <i
+                            class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="info-media">
+                    <!-- Placeholder for a video or dynamic image -->
+                    <a href="https://www.youtube.com/playlist?list=PLgvYXhAXUB2NPL1sUekyieaesqxw-psyC" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="media-card">
+                            <img src="assets/images/hero.png" alt="Cultura y Teatro">
+                            <div class="play-btn"><i class="ph-fill ph-play-circle"></i></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programación -->
+    <section id="programacion" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Nuestra <span class="highlight">Programación</span></h2>
+                <p>Conoce los horarios y las obras de elencos que se presentarán cada día. Selecciona tu turno para ver
+                    la información.</p>
+            </div>
+
+            <div class="tabs-container">
+                <button class="tab-btn active" onclick="openTab('manana', event)">Turno Mañana</button>
+                <button class="tab-btn" onclick="openTab('tarde', event)">Turno Tarde</button>
+            </div>
+
+            <div id="manana" class="tab-content active">
+                <div class="schedule-grid">
+                    <!-- Lunes -->
+                    <div class="schedule-day">
+                        <div class="day-header">Lunes 19 de octubre</div>
+                        <div class="time-slot"><strong>7:30</strong> Presentación</div>
+                        <div class="time-slot"><strong>7:50 a 10:45</strong> Obras de escuelas</div>
+                        <div class="time-slot highlight-slot"><strong>11:00</strong> Obra de elenco</div>
+                        <div class="obra-card">
+                            <h4>El pajarito</h4>
+                            <p class="obra-details"><strong>Libro y dirección:</strong> Juan Santilli</p>
+                            <p class="obra-details"><strong>Actúan:</strong> Agustina Zanichelli y David Ganduglia</p>
+                            <p class="obra-desc">Brilla el sol y cantan los pájaros: una pareja camina por un parque,
+                                tomados de la mano, aunque el gesto tiene mucho más de mecánico que de amoroso...</p>
+                            <p class="obra-duration"><strong>Duración:</strong> 50 minutos</p>
+                        </div>
+                    </div>
+                    <!-- Martes -->
+                    <div class="schedule-day">
+                        <div class="day-header">Martes 20 de octubre</div>
+                        <div class="time-slot"><strong>7:30</strong> Presentación</div>
+                        <div class="time-slot"><strong>7:50 a 10:45</strong> Obras de escuelas</div>
+                        <div class="time-slot highlight-slot"><strong>11:00</strong> Obra de elenco</div>
+                        <div class="obra-card">
+                            <h4>Borderville S.A</h4>
+                            <p class="obra-details"><strong>Compañía:</strong> Épica Elíptica</p>
+                            <p class="obra-desc">En Borderville S.A., nada funciona como debería. Todas las escenas
+                                encuentran un eje en común: su desenlace caótico y el humor como crítica...</p>
+                            <p class="obra-details"><strong>Actuaciones:</strong> Agustina Zanichelli, David Ganduglia,
+                                Yesi Lifschitz, Maximiliano Martin y Victoria Lanza.</p>
+                            <p class="obra-details"><strong>Dirección:</strong> David Ganduglia</p>
+                            <p class="obra-duration"><strong>Duración:</strong> 50 minutos</p>
+                        </div>
+                    </div>
+                    <!-- Miércoles -->
+                    <div class="schedule-day">
+                        <div class="day-header">Miércoles 21 octubre</div>
+                        <div class="time-slot"><strong>7:30</strong> Presentación</div>
+                        <div class="time-slot"><strong>7:50 a 10:45</strong> Obras de escuelas</div>
+                        <div class="time-slot highlight-slot"><strong>11:00</strong> Obra de elenco</div>
+                        <div class="obra-card">
+                            <h4>Meraviglioso</h4>
+                            <p class="obra-details"><strong>De:</strong> Lucas Di Giorgio (De CABA)</p>
+                            <p class="obra-desc">Un muchacho. Un tipo común. Su casa y todas las generaciones que guarda
+                                adentro. Las manías. Sus cosas...</p>
+                            <p class="obra-details"><strong>Interprete:</strong> Lucas Di Giorgio</p>
+                            <p class="obra-details"><strong>Dramaturgia:</strong> Lucas Di Giorgio, Marina Barbera</p>
+                            <p class="obra-details"><strong>Dirección:</strong> Marina Barbera</p>
+                            <p class="obra-duration"><strong>Duración:</strong> 45 minutos</p>
+                        </div>
+                    </div>
+                    <!-- Jueves -->
+                    <div class="schedule-day">
+                        <div class="day-header">Jueves 22 de octubre</div>
+                        <div class="time-slot"><strong>7:30</strong> Presentación</div>
+                        <div class="time-slot"><strong>7:50 a 10:45</strong> Obras de escuelas</div>
+                        <div class="time-slot highlight-slot"><strong>11:00</strong> Obra de elenco</div>
+                        <div class="obra-card">
+                            <h4>El amor es puro cuento</h4>
+                            <p class="obra-details"><strong>De:</strong> Julia Esquivel (De CABA)</p>
+                            <p class="obra-desc">Unipersonal de humor que reúne cuentos de Eduardo Galeano, Ricardo
+                                Mariño, Isabel Allende y Ángeles Mastretta. Contados con mucho humor y picardía...</p>
+                            <p class="obra-duration"><strong>Duración:</strong> 45 minutos</p>
+                        </div>
+                    </div>
+                    <!-- Viernes -->
+                    <div class="schedule-day">
+                        <div class="day-header">Viernes 23 de octubre</div>
+                        <div class="time-slot"><strong>7:30</strong> Presentación</div>
+                        <div class="time-slot"><strong>7:50 a 10:45</strong> Obras de escuelas</div>
+                        <div class="time-slot highlight-slot"><strong>11:00</strong> Obra de elenco</div>
+                        <div class="obra-card mb-1">
+                            <h4>El paquete</h4>
+                            <p class="obra-details"><strong>De:</strong> Mimí Harvey</p>
+                            <p class="obra-details"><strong>Actúa:</strong> Caterina Brovelli | <strong>Dir:</strong>
+                                Silvana Pierres</p>
+                        </div>
+                        <div class="obra-card mb-1">
+                            <h4>Las locas del pañal</h4>
+                            <p class="obra-details"><strong>De:</strong> Silvana Pierres</p>
+                        </div>
+                        <div class="obra-card">
+                            <h4>Microescenas por la Memoria</h4>
+                            <p class="obra-details"><strong>Actúan:</strong> Graciela Ponsa, Claudia González, Leticia
+                                Ramos, Adriana Matar</p>
+                            <p class="obra-details"><strong>Dirección:</strong> Silvana Pierres</p>
+                            <p class="obra-duration"><strong>Duración total:</strong> 25 minutos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tarde" class="tab-content">
+                <div class="empty-tab-message">
+                    <i class="ph ph-calendar-blank empty-tab-icon"></i>
+                    <h3>Programación Turno Tarde</h3>
+                    <p class="empty-tab-text">La programación para el turno tarde se actualizará próximamente
+                        con las obras de elenco confirmadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Importante -->
+    <section id="importante" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2><span class="highlight">Importante</span></h2>
+            </div>
+
+            <div class="culture-text-block importante-content">
+                <h3>DESCRIPCIÓN DEL PROYECTO PREVISTO</h3>
+                <p>La educación por el arte es un espacio de formación
+                    muy completo, en el que las personas involucradas pueden reconocerse como parte de una sociedad que,
+                    con sus acciones e invenciones cotidianas, construye y reconoce su propia cultura. En ese sentido,
+                    el teatro posibilita nuevas formas de aprendizaje e interpretación, propiciando una experiencia
+                    artística, crítica, individual y colectiva, contribuyendo al desarrollo de la identidad cultural,
+                    con el soporte de un lenguaje complejo y enriquecedor: el lenguaje teatral, escénico. Así lo plantea
+                    María del Carmen Bobes Naves (2018): “Frente a los otros géneros literarios que utilizan sólo la
+                    palabra, el teatro utiliza en su expresión, signos de varios sistemas semióticos”. Vale decir que el
+                    teatro abarca no sólo el texto literario, sino también otros signos en la representación ya que “es
+                    un sistema artístico que integra un conjunto de artes que renuncian a su propia autonomía para
+                    funcionar como una estructura artística nueva”.1</p>
+                <p>Los diseños curriculares de la provincia de Buenos
+                    Aires proponen que el aprendizaje en la escuela secundaria, en Teatro, Literatura y Prácticas del
+                    lenguaje se desarrolle a través de prácticas sociales de escritura y de lectura, es decir, de la
+                    participación de cada estudiante en situaciones reales en las que el lenguaje sea la herramienta
+                    para lograr performances individuales y colectivas. Sin embargo, no es sencillo encontrar esos
+                    espacios en los que puedan insertarse las/los/les estudiantes para poner en práctica sus habilidades
+                    sociales y comunicativas.</p>
+                <p>Siguiendo estos preceptos, desde 2011, un colectivo de
+                    docentes de la Escuela Secundaria organiza el Encuentro Juvenil de Teatro, en la ciudad de Necochea.
+                    En este evento se presentan puestas en escena que el estudiantado prepara junto con sus
+                    profesoras/es, lo que favorece la lectura de obras de teatro de distintos autores, las puestas en
+                    escena de textos clásicos, la escritura de textos dramáticos a partir de improvisaciones, la
+                    adaptación de cuentos, historias, leyendas al lenguaje teatral y, finalmente, el montaje de obras
+                    para presentar en el escenario de un teatro real y ante un público desconocido.</p>
+                <p>Además, al presenciar las puestas en escena de
+                    diversas escuelas, las y los estudiantes se forman como espectadores de teatro y otras artes
+                    escénicas que también se expresan a través de la metáfora verbal, visual, estética. Todo el proceso
+                    permite la participación desde ámbitos muy diversos, en un trabajo grupal en el que cada estudiante
+                    elige qué rol va a cumplir: lo actoral, la dramaturgia, la escenografía, vestuario, sonido o un
+                    trabajo gráfico de publicidad y difusión de su producción dramática.</p>
+                <p>En virtud de mejorar la propuesta ofrecida al
+                    alumnado, en el contexto del Encuentro Juvenil de Teatro se desarrolla un evento de teatro
+                    independiente, que permite ofrecer al estudiantado obras de elencos de teatro, locales y de otras
+                    ciudades de la provincia o del país. Esto genera un circuito para los elencos de estas disciplinas
+                    (teatro, danza, clown, etc.), que cuentan con este espacio en nuestra ciudad para presentar sus
+                    obras.</p>
+                <p>Desde 2018 y hasta 2024, se han realizado funciones en
+                    las distintas localidades del distrito de Necochea, destinadas a las escuelas secundarias de Claraz,
+                    Santamarina, Energía, Juan N. Fernández y La Dulce, escuelas y poblaciones que no acceden fácilmente
+                    a espectáculos teatrales.</p>
+
+                <h3>DESTINATARIOS</h3>
+                <ul>
+                    <li>Jóvenes de las escuelas secundarias del distrito y de la zona, de gestión estatal o privada y de
+                        talleres de teatro, música, literatura o danza.</li>
+                    <li>Grupos juveniles independientes o de talleres de teatro, danza o música.</li>
+                    <li>Estudiantes del Profesorado de Teatro, de Danza, Expresión corporal y Música de la Escuela
+                        Provincial de Arte Nº 1, “Orillas del Quequén”.</li>
+                </ul>
+
+                <h3>OBJETIVOS</h3>
+                <p>Promover y sostener un Encuentro anual de teatro, de
+                    acceso gratuito, destinado a los jóvenes de escuelas secundarias, talleres de teatro y estudiantes
+                    del Profesorado de Teatro, Danza o Expresión corporal, del distrito de Necochea y de la zona, que
+                    les permita:</p>
+                <ul>
+                    <li>Construir y presentar sus propias dramatizaciones descubriendo sus capacidades creativas.</li>
+                    <li>Conocer el lenguaje del teatro en su espacio natural.</li>
+                    <li>Presenciar puestas en escena de elencos profesionales de teatro y formarse como espectadores de
+                        las artes escénicas, valorando nuestra cultura y el trabajo de nuestros artistas.</li>
+                    <li>Fortalecer el trabajo en equipo y la cooperación entre los participantes.</li>
+                    <li>Priorizar la calidad de Encuentro del evento, en vez de la de concurso, ya que de este modo no
+                        adquiere carácter competitivo, sino el sentido de compartir las puestas en escena de un modo
+                        horizontal, democrático y colectivo.</li>
+                    <li>Sostener la sede en la que se ofrecen obras y, en la medida de lo posible, llevar una puesta en
+                        escena a cada una de las localidades del distrito de Necochea para que las y los estudiantes se
+                        acerquen a este lenguaje artístico y puedan participar del Encuentro.</li>
+                    <li>Alimentar los circuitos teatrales que permitan a los elencos y compañías presentar sus obras
+                        ante públicos diversos.</li>
+                    <li>Ofrecer talleres o seminarios de actuación, escenografía, sonido, etc. destinados a estudiantes
+                        de artes escénicas, dictados por artistas docentes de los elencos invitados.</li>
+                </ul>
+                <p>El tema de las obras a presentar por las escuelas es
+                    libre, como todos los años, pero es condición que sean temas adecuados para el público juvenil de la
+                    escuela secundaria, respetuosos de las diversidades culturales, sociales, políticas y de género, que
+                    no constituyan apología de la violencia, de la discriminación, de la xenofobia, del racismo, del
+                    sexismo, que no reproduzcan estereotipos estéticos producidos por los medios de comunicación, ni
+                    traten con descuido temas sensibles como el suicidio, las adicciones, los cambios de género, etc.
+                    Todos esos temas deben ser tratados con el cuidado que merecen nuestros/as/es estudiantes.</p>
+                <p>En 2026 se cumplen cincuenta años del Golpe Militar
+                    que interrumpió el proceso democrático argentino y sumió al país en su etapa más oscura, la del
+                    terrorismo de Estado. Desde la organización del evento, adhiriendo a la causa de Memoria, Verdad y
+                    Justicia y a la campaña “Florecerán pañuelos”, de Abuelas de Plaza de Mayo invitamos, aunque no de
+                    modo excluyente, a trabajar también con este tema, promoviendo la reflexión sobre lo ocurrido y un
+                    compromiso colectivo para que esa experiencia nunca vuelva a suceder. El arte problematiza,
+                    interpela, crea conciencia y es un gran lenguaje para expresar ideas y sentimientos acerca de este
+                    pasado que aún nos toca tan de cerca.</p>
+                <p>Por otra parte, en esta edición nº 15, tenemos la
+                    alegría de contar con una participación muy especial: la de tres grupos de adolescentes mexicanos.
+                    Estos grupos provienen de un encuentro teatral que se realiza en ciudad de México organizado por la
+                    Escuela Integral de Artes Escénicas GuzArt (México) denominado Concurso Nacional de Teatro Escolar
+                    Teatralizarte MX. Este encuentro, dentro del nivel de escuela preparatoria (equivalente a nuestra
+                    escuela secundaria) trabajan con tres modalidades: teatro de texto, teatro indígena y teatro
+                    musical, cada una con su respectivo grupo ganador. Por ello viajarán a nuestro Encuentro Juvenil,
+                    los grupos ganadores de cada modalidad.</p>
+                <p>La organización del evento mexicano asumiría los
+                    viáticos correspondientes, por lo que no implicaría un costo económico para el Encuentro Juvenil de
+                    Teatro, pero le aportará un carácter internacional a nuestro evento, abriendo un puente de
+                    intercambio artístico y pedagógico entre ambos países.</p>
+
+                <h3>PROGRAMACIÓN GENERAL</h3>
+                <ul class="no-bullets">
+                    <li><strong>Fechas:</strong> Desde el lunes 19 hasta el viernes 23 de octubre de 2026</li>
+                    <li><strong>Lugar:</strong> Teatro Municipal Luis Sandrini, calle 54 N° 3080, teléfono 2262 425705
+                    </li>
+                    <li><strong>Horarios:</strong> De 7:30 a 12 horas y de 13:30 a 17 horas</li>
+                    <li><strong>Entradas:</strong> Gratuitas para los cursos de escuelas secundarias y talleres de
+                        teatro, danza, etc.</li>
+                    <li>Si los recursos económicos y logísticos lo permiten, presentaciones en las localidades del
+                        distrito a coordinar con instituciones de cada localidad.</li>
+                </ul>
+
+                <h3>ACLARACIONES SOBRE LA PROGRAMACIÓN GENERAL</h3>
+                <p>Cada día, durante la mañana, se realizará la
+                    presentación de las obras preparadas por las escuelas.</p>
+                <p>A las 11 de la mañana, se presentará la obra de
+                    elenco, terminando ese turno a las 12 h.</p>
+                <p>Durante la tarde, se realizará la presentación de la
+                    obra de elenco en primer término, a las 13:30, para luego proseguir con las obras preparadas en las
+                    escuelas hasta las 17 h.</p>
+                <p>En los años previos se han presentado entre cinco y
+                    siete obras de escuelas por turno lo que, considerando los cinco días con dos turnos (diez turnos en
+                    total), resulta en un total de aproximadamente sesenta obras de las escuelas de Necochea y distritos
+                    como Tandil, Benito Juárez, A. González Chávez, Ayacucho, Laprida, Tres Arroyos o Lobería, entre
+                    otros.</p>
+                <p>Cada día y en cada turno se presenta, por lo menos,
+                    una obra de teatro, clown o danza, de elencos profesionales, en un total de diez funciones de
+                    elencos o más si se confirman funciones en el interior del distrito.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Participar (Formulario) -->
+    <section id="participar" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Inscribe a tu <span class="highlight">Grupo</span></h2>
+                <p>Completa el siguiente formulario para participar en la próxima edición del encuentro. ¡Es tu momento
+                    de brillar en el escenario!</p>
+            </div>
+
+            <div class="form-container">
+                <!-- Configurado con FormSubmit para enviar a ejtnecochea@gmail.com -->
+                <form action="https://formsubmit.co/ejtnecochea@gmail.com" method="POST" class="custom-form">
+                    <!-- Configuración del correo -->
+                    <input type="hidden" name="_subject" value="Nueva Inscripción al Encuentro Juvenil de Teatro">
+                    <!-- Opcional: Deshabilita el captcha (false) o manténlo (true) -->
+                    <input type="hidden" name="_captcha" value="true">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo del representante del grupo</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="grupo">Nombre del Grupo</label>
+                            <input type="text" id="grupo" name="grupo" required placeholder="Ej. Los Dramáticos">
+                        </div>
+                        <div class="form-group">
+                            <label for="cantidad">Cantidad de participantes</label>
+                            <input type="number" id="cantidad" name="cantidad" required min="1" placeholder="Ej. 5">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono (WhatsApp)</label>
+                            <input type="tel" id="telefono" name="telefono" required placeholder="+54 11 1234 5678">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="idea">Idea de la Obra / Sinopsis Breve</label>
+                        <textarea id="idea" name="idea" rows="4" required
+                            placeholder="Cuéntanos brevemente sobre la obra o la temática que presentarán..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-submit">Enviar Inscripción <i
+                            class="ph ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Cultura View -->
+    <main id="view-cultura" class="view-section">
+        <header class="page-header">
+            <div class="container">
+                <h1>El Teatro y la Cultura</h1>
+                <p>Transformando realidades a través de la expresión artística juvenil.</p>
+                <a href="#informacion" class="back-btn"><i class="ph ph-arrow-left"></i> Volver atrás</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                
+                <div class="culture-text-block">
+                    <p>En el mundo actual, hiperconectado pero a menudo solitario, la cultura se erige como un puente fundamental para la comprensión mutua. Los jóvenes de hoy se enfrentan a desafíos sin precedentes: la presión de las redes sociales, la ansiedad sobre el futuro, y la búsqueda constante de identidad en un entorno que cambia a un ritmo vertiginoso.</p>
+                    
+                    <h3>El Escenario como Refugio</h3>
+                    <p>El teatro ofrece un espacio seguro. Cuando un joven sube al escenario, no solo está interpretando un papel, está canalizando sus propias experiencias, sus miedos y sus esperanzas a través de un personaje. Es una catarsis colectiva donde tanto el actor como el espectador se encuentran y se reconocen.</p>
+                    
+                    <h3>Nuevas Problemáticas, Nuevas Voces</h3>
+                    <p>A través de las artes escénicas, se visibilizan problemáticas que muchas veces son ignoradas por la sociedad adulta. El acoso escolar, la salud mental, la diversidad y el cambio climático son temas recurrentes que los propios jóvenes eligen llevar a escena para generar debate y conciencia.</p>
+                </div>
+
+                <div class="section-header text-center">
+                    <h2>El Arte en <span class="highlight">Acción</span></h2>
+                </div>
+                
+                <div class="culture-grid">
+                    <div class="culture-card">
+                        <img src="assets/images/gallery1.png" alt="Jóvenes actuando">
+                        <div class="culture-card-content">
+                            <h4>Expresión Libre</h4>
+                            <p>Un espacio para que cada joven encuentre su voz y pueda comunicarla sin miedos ni prejuicios.</p>
+                        </div>
+                    </div>
+                    <div class="culture-card">
+                        <img src="assets/images/gallery2.png" alt="Público en el teatro">
+                        <div class="culture-card-content">
+                            <h4>Comunidad</h4>
+                            <p>El público forma parte esencial del fenómeno teatral, cerrando el ciclo de la comunicación empática.</p>
+                        </div>
+                    </div>
+                    <div class="culture-card">
+                        <img src="assets/images/hero.png" alt="Escenario iluminado">
+                        <div class="culture-card-content">
+                            <h4>Luz en la Oscuridad</h4>
+                            <p>El arte tiene el poder de iluminar aquellas realidades que necesitan ser vistas y comprendidas.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Edición 2023 View -->
+    <main id="view-edicion2023" class="view-section">
+        <header class="page-header">
+            <div class="container">
+                <h1>Edición 2023</h1>
+                <p>Una noche inolvidable donde el arte y la juventud tomaron el escenario.</p>
+                <a href="#encuentros" class="back-btn"><i class="ph ph-arrow-left"></i> Volver a la galería</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="info-layout">
+                    <div class="info-text">
+                        <h2>Resumen del <span class="highlight">Encuentro</span></h2>
+                        <p>En el año 2023, el Encuentro Juvenil de Teatro reunió a más de 15 grupos teatrales de diferentes
+                            instituciones. La temática central rondó en torno a la identidad, las redes sociales y el
+                            cuidado del medio ambiente.</p>
+                        <p>Fue una jornada intensa de dos días donde no solo se presentaron obras, sino que se dictaron
+                            talleres de improvisación, escenografía y maquillaje teatral para todos los inscriptos.</p>
+                        <ul class="info-list">
+                            <li><i class="ph ph-check-circle"></i> 15 Grupos Participantes</li>
+                            <li><i class="ph ph-check-circle"></i> +300 Espectadores</li>
+                            <li><i class="ph ph-check-circle"></i> 3 Talleres de formación</li>
+                        </ul>
+                    </div>
+                    <div class="info-media">
+                        <div class="media-card">
+                            <img src="assets/images/gallery1.png" alt="Obra de teatro 2023">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header text-center mt-6">
+                    <h2>Galería de <span class="highlight">Imágenes</span></h2>
+                </div>
+                <div class="gallery-scroll">
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery1.png" alt="Escena 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery2.png" alt="Escena 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/hero.png" alt="Escena 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Edición 2024 View -->
+    <main id="view-edicion2024" class="view-section">
+        <header class="page-header">
+            <div class="container">
+                <h1>Edición 2024</h1>
+                <p>Una edición marcada por la innovación escénica y obras que cautivaron a todo el público presente.</p>
+                <a href="#encuentros" class="back-btn"><i class="ph ph-arrow-left"></i> Volver a la galería</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="info-layout">
+                    <div class="info-text">
+                        <h2>Resumen del <span class="highlight">Encuentro</span></h2>
+                        <p>La edición 2024 destacó por la diversidad de géneros teatrales abordados por los jóvenes, desde dramas intensos hasta comedias musicales que hicieron vibrar la sala.</p>
+                        <p>Se introdujo por primera vez el formato de "teatro foro", permitiendo al público debatir e interactuar con los actores al finalizar las obras.</p>
+                        <ul class="info-list">
+                            <li><i class="ph ph-check-circle"></i> 18 Grupos Participantes</li>
+                            <li><i class="ph ph-check-circle"></i> Teatro Foro Interactivo</li>
+                            <li><i class="ph ph-check-circle"></i> Mención especial a la mejor escenografía</li>
+                        </ul>
+                    </div>
+                    <div class="info-media">
+                        <div class="media-card">
+                            <img src="assets/images/gallery2.png" alt="Obra de teatro 2024">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-header text-center mt-6">
+                    <h2>Galería de <span class="highlight">Imágenes</span></h2>
+                </div>
+                <div class="gallery-scroll">
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery2.png" alt="Escena 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery1.png" alt="Escena 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/hero.png" alt="Escena 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Edición 2025 View -->
+    <main id="view-edicion2025" class="view-section">
+        <header class="page-header">
+            <div class="container">
+                <h1>Edición 2025</h1>
+                <p>Nuevos talentos brillaron en el escenario, consolidando el encuentro como referente cultural juvenil.</p>
+                <a href="#encuentros" class="back-btn"><i class="ph ph-arrow-left"></i> Volver a la galería</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="info-layout">
+                    <div class="info-text">
+                        <h2>Resumen del <span class="highlight">Encuentro</span></h2>
+                        <p>En el 2025, el Encuentro Juvenil de Teatro creció de manera exponencial. Se sumaron grupos de localidades vecinas, enriqueciendo el intercambio cultural.</p>
+                        <p>Se realizaron intervenciones artísticas sorpresa en el hall de entrada y se publicaron fanzines escritos por los mismos jóvenes con reflexiones sobre sus obras.</p>
+                        <ul class="info-list">
+                            <li><i class="ph ph-check-circle"></i> +20 Grupos Teatrales</li>
+                            <li><i class="ph ph-check-circle"></i> Intercambio Regional</li>
+                            <li><i class="ph ph-check-circle"></i> Publicación de Fanzines</li>
+                        </ul>
+                    </div>
+                    <div class="info-media">
+                        <div class="media-card">
+                            <img src="assets/images/gallery1.png" alt="Obra de teatro 2025">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-header text-center mt-6">
+                    <h2>Galería de <span class="highlight">Imágenes</span></h2>
+                </div>
+                <div class="gallery-scroll">
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery1.png" alt="Escena 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/hero.png" alt="Escena 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery2.png" alt="Escena 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Edición 2026 View -->
+    <main id="view-edicion2026" class="view-section">
+        <header class="page-header">
+            <div class="container">
+                <h1>Edición 2026</h1>
+                <p>La edición que rompió récords de participación y asistencia, uniendo a la comunidad con el arte.</p>
+                <a href="#encuentros" class="back-btn"><i class="ph ph-arrow-left"></i> Volver a la galería</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="info-layout">
+                    <div class="info-text">
+                        <h2>Resumen del <span class="highlight">Encuentro</span></h2>
+                        <p>El año 2026 marcó un antes y un después en la historia de nuestro festival. Con localidades agotadas todos los días, demostramos que el teatro joven está más vivo que nunca.</p>
+                        <p>Las obras de este año se caracterizaron por un alto nivel de producción independiente, luces innovadoras y música original compuesta por los propios jóvenes.</p>
+                        <ul class="info-list">
+                            <li><i class="ph ph-check-circle"></i> Localidades Agotadas</li>
+                            <li><i class="ph ph-check-circle"></i> Cobertura de Medios Locales</li>
+                            <li><i class="ph ph-check-circle"></i> Más de 500 Espectadores diarios</li>
+                        </ul>
+                    </div>
+                    <div class="info-media">
+                        <div class="media-card">
+                            <img src="assets/images/gallery2.png" alt="Obra de teatro 2026">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-header text-center mt-6">
+                    <h2>Galería de <span class="highlight">Imágenes</span></h2>
+                </div>
+                <div class="gallery-scroll">
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery2.png" alt="Escena 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/hero.png" alt="Escena 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/gallery1.png" alt="Escena 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="assets/images/logo.png" alt="Encuentro Juvenil de Teatro" class="footer-logo">
+                <p>Encuentro Juvenil de Teatro.<br>Transformando realidades a través del arte.</p>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos y Contáctanos</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1CM3x5RXkg/" target="_blank" aria-label="Facebook"><i
+                            class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="https://www.instagram.com/ejtnecochea?utm_source=qr&igsh=MTFzcncxdnlna2FnNw=="
+                        target="_blank" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#" id="whatsapp-btn" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                    <a href="#" id="email-btn" aria-label="Email"><i class="ph-fill ph-envelope-simple"></i></a>
+                </div>
+                <div id="contact-info-display" class="contact-info-display">
+                    <!-- Contact details will be displayed here via JS -->
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Encuentro Juvenil de Teatro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
